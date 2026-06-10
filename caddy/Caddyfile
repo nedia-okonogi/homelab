@@ -51,5 +51,5 @@ bytestash.home.lab {
 
 dashdot.home.lab {
     tls internal
-    reverse_proxy bytestash:3001
+    reverse_proxy dashdot:3001
 }
