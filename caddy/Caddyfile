@@ -1,0 +1,55 @@
+tools.home.lab {
+    tls internal
+    root * /srv/webapps
+    file_server
+}
+
+homarr.home.lab {
+    tls internal
+    reverse_proxy homarr:7575
+}
+
+portainer.home.lab {
+    tls internal
+    reverse_proxy portainer:9000
+}
+
+trilium.home.lab {
+    tls internal
+    reverse_proxy trilium:8080
+}
+
+karakeep.home.lab {
+    tls internal
+    reverse_proxy karakeep:3000
+}
+
+vaultwarden.home.lab {
+    tls internal
+    reverse_proxy vaultwarden:80
+}
+
+glances.home.lab {
+    tls internal
+    reverse_proxy glances:61208
+}
+
+beszel.home.lab {
+    tls internal
+    reverse_proxy beszel:8090
+}
+
+linkding.home.lab {
+    tls internal
+    reverse_proxy linkding:9090
+}
+
+bytestash.home.lab {
+    tls internal
+    reverse_proxy bytestash:5000
+}
+
+dashdot.home.lab {
+    tls internal
+    reverse_proxy bytestash:3001
+}
